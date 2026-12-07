@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "华夏千年·古城探迹",
+  "short_name": "古城探迹",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171a18",
+  "theme_color": "#192b27",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "orientation": "portrait",
+  "description": "扫描朝代文字，探索中国古代城市与3D建筑。",
+  "prefer_related_applications": false
+}
